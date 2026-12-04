@@ -10,11 +10,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		tVmtFOGq3fz/mqjVJPM4CGdHpho=
+		nY+bEgD9Vscw6FCK4V/EG2DBp+Q=
 		</data>
 		<key>Modules/AppierAdsAdMobMediation.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		j34hIgRXG2Jxkay00RyW3EnmqpI=
+		Ouz8jknX5+gQ7whRTRICc3on9wU=
 		</data>
 		<key>Modules/AppierAdsAdMobMediation.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/AppierAdsAdMobMediation.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		SrLUUfik5XjmPJYY+R8SBi98biM=
+		CjFmdnX9u3wkAZi8UBYHZy4eAHU=
 		</data>
 		<key>Modules/AppierAdsAdMobMediation.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		j34hIgRXG2Jxkay00RyW3EnmqpI=
+		Ouz8jknX5+gQ7whRTRICc3on9wU=
 		</data>
 		<key>Modules/AppierAdsAdMobMediation.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/AppierAdsAdMobMediation.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		wLNiuauTPp4qkr7sL2LlkDJZhXk=
+		ueu1yXJrmZ/wCfbk007IQyycQ/Q=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qIeMW6KSkPiOwNZYSy2K3jER3FIyvT5H38mAbK4eI6U=
+			46qktO8KyNZkxkeOH8hehwJ9R4cTgX0h1pdPhUMo+5w=
 			</data>
 		</dict>
 		<key>Modules/AppierAdsAdMobMediation.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			A6a5K56fOGXNxX6dElEmxYnw/4vQ5T9VKJFmeWoItGM=
+			bIJ6OQC0MGXDs7IUhmIV7FSPQeqnbUCUhke6ToRJ82Y=
 			</data>
 		</dict>
 		<key>Modules/AppierAdsAdMobMediation.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qIeMW6KSkPiOwNZYSy2K3jER3FIyvT5H38mAbK4eI6U=
+			46qktO8KyNZkxkeOH8hehwJ9R4cTgX0h1pdPhUMo+5w=
 			</data>
 		</dict>
 		<key>Modules/AppierAdsAdMobMediation.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			C0ZvjIpWzcOTa4kqsCLnSL28ICCqhJD9OpD/+2Xo2lg=
+			p1VoBnjj2GeJMtolsz9fQK1CS3WsTTKiU64ZuvHLLf0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
