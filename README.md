@@ -13,7 +13,7 @@ Each adapter major version is built against one Google Mobile Ads (GMA) SDK majo
 | `3.x` | `~> 13.0` | `~> 2.2` | `13.0` |
 | `2.x` | `~> 12.4` | `~> 2.2` | `12.0` |
 
-The rest of this guide describes the `3.x` line. For GMA 12, use adapter `~> 2.1` with `Google-Mobile-Ads-SDK ~> 12.4` and an iOS `12.0` deployment target; everything else is the same.
+The rest of this guide describes the `3.x` line. For GMA 12, use adapter `~> 2.1` with Google Mobile Ads SDK `~> 12.4` and an iOS `12.0` deployment target; everything else is the same.
 
 ## Prerequisites
 
@@ -36,21 +36,17 @@ In Xcode, go to **File › Add Package Dependencies** and enter:
 https://github.com/appier/ads-ios-admob-mediation
 ```
 
+Set the dependency rule to **Up to Next Major Version** from `3.1.0`.
+
 Also add the following packages separately:
 - [Google Mobile Ads SDK](https://github.com/googleads/swift-package-manager-google-mobile-ads) (`~> 13.0`)
 - [AppierAds SDK](https://github.com/appier/ads-ios-sdk) (`~> 2.2`)
 
-Then add `-ObjC` to your app target's **Build Settings › Other Linker Flags**. The adapter ships as a static library and GMA only looks it up by its class name, so nothing in your code references it; without `-ObjC` the linker can drop it and GMA never calls the Appier adapter. CocoaPods adds this flag for you.
+Then add `-ObjC` to your app target's **Build Settings › Other Linker Flags**. The adapter ships as a static library and GMA only looks it up by its class name, so nothing in your code references it; without `-ObjC` the linker can drop it and GMA never calls the Appier adapter.
 
 ### CocoaPods
 
-Add to your `Podfile`:
-
-```ruby
-pod 'AppierAdsAdMobMediation', '~> 3.0'
-pod 'AppierAds', '~> 2.2'
-pod 'Google-Mobile-Ads-SDK', '~> 13.0'
-```
+New versions are no longer published to CocoaPods, because [CocoaPods Trunk is read-only](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) since December 2026. Versions up to `3.1.0` stay installable there; use Swift Package Manager for later ones.
 
 ## Initialize the Ads SDK
 
