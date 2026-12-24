@@ -25,21 +25,17 @@ In Xcode, go to **File › Add Package Dependencies** and enter:
 https://github.com/appier/ads-ios-admob-mediation
 ```
 
+Set the dependency rule to **Up to Next Major Version** from `2.2.0`.
+
 Also add the following packages separately:
 - [Google Mobile Ads SDK](https://github.com/googleads/swift-package-manager-google-mobile-ads) (`~> 12.4`)
 - [AppierAds SDK](https://github.com/appier/ads-ios-sdk) (`~> 2.2`)
 
-Then add `-ObjC` to your app target's **Build Settings › Other Linker Flags**. The adapter ships as a static library and GMA only looks it up by its class name, so nothing in your code references it; without `-ObjC` the linker can drop it and GMA never calls the Appier adapter. CocoaPods adds this flag for you.
+Then add `-ObjC` to your app target's **Build Settings › Other Linker Flags**. The adapter ships as a static library and GMA only looks it up by its class name, so nothing in your code references it; without `-ObjC` the linker can drop it and GMA never calls the Appier adapter.
 
 ### CocoaPods
 
-Add to your `Podfile`:
-
-```ruby
-pod 'AppierAdsAdMobMediation', '~> 2.1'
-pod 'AppierAds', '~> 2.2'
-pod 'Google-Mobile-Ads-SDK', '~> 12.4'
-```
+New versions are no longer published to CocoaPods, because [CocoaPods Trunk is read-only](https://blog.cocoapods.org/CocoaPods-Specs-Repo/) since December 2026. Versions up to `2.2.0` stay installable there; use Swift Package Manager for later ones.
 
 ## Initialize the Ads SDK
 
