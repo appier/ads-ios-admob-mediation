@@ -77,6 +77,4 @@ test_results
 AppierAdsFramework/
 artifacts/
 
-### CocoaPods ###
-Pods/
 .build/
